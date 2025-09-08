@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gyroid Photonics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+
+</head>
+<body>
+
+  <!-- Particle animation background -->
+  <div id="tsparticles"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo-wrapper">
+      <img src="images/logo.png" alt="Gyroid Photonics Logo" class="nav-logo" />
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">☰</button>
+<div class="nav-links" id="site-nav">
+  <a href="#">Home</a>
+  <a href="#">Technology</a>
+  <a href="#contact">Contact</a>
+</div>
+
+   
+  </nav>
+
+ <section class="hero">
+  <div class="hero-content">
+    <img src="images/bee.png" alt="Hero Icon" class="hero-logo" />
+
+    <h1 class="gradient-text">
+  Safety &amp; <span id="hero-rotator" class="rotator">Health</span> by Light
+</h1>
+
+
+    <!-- Trust/positioning badges -->
+    <ul class="hero-badges" aria-label="Key highlights">
+      <li>Deep-tech</li>
+      <li>IISc-incubated</li>
+      <li>Laser spectroscopy · AI</li>
+    </ul>
+
+    <p class="tagline">Innovations and Technologies Private Limited</p>
+
+    <p class="description">
+      A <span class="hl">deep-tech</span> start-up incubated at the
+      <span class="hl">Indian Institute of Science</span>.<br />
+      Our vision is to deliver <span class="hl">futuristic technology</span> today
+      for the <span class="hl">safety</span> and <span class="hl">health</span> of everyone in the world.
+    </p>
+
+    <!-- Calls to action -->
+    <div class="hero-ctas">
+      <a href="#showcase" class="btn btn-primary">Explore Technology</a>
+      <a href="#contact" class="btn btn-ghost">Contact Us</a>
+    </div>
+
+    <!-- subtle scroll cue -->
+    <div class="scroll-cue" aria-hidden="true">Scroll</div>
+  </div>
+</section>
+
+
+<section class="section whatwe-do">
+  <div class="wwd-wrap">
+    <!-- LEFT: narrative -->
+    <aside class="wwd-left">
+      <h2 class="gradient-text">What We do..</h2>
+
+      <p>We provide photon-based technologies and services to society. Based on our over 40 years of research experience in developing instruments and novel technologies we specialise in solving problems related to various aspects of life, like health, materials, drugs, etc., involving any kind of chemical/ biological system. We use the principle of chemical bond-specific markers to identify the issues to elucidate the status of the system, as true (healthy) or False(diseased).</p>
+
+      <p>Our objectives include the use of machine learning and artificial intelligence approaches to deliver technology, which is rapid, precise and accurate, non-invasive, non-destructive, and easy to use.</p>
+
+      <p>We also provide customer-specific solutions both by research and also by the deployment of custom-designed technologies for specific problems.</p>
+    </aside>
+
+    <!-- RIGHT: cards -->
+    <div class="wwd-right">
+      <!-- CARD -->
+      <article class="wwd-card">
+        <div class="wwd-icon" aria-hidden="true">
+          <!-- plus/health icon -->
+          <svg viewBox="0 0 24 24"><path d="M11 3h2v8h8v2h-8v8h-2v-8H3v-2h8z"/></svg>
+        </div>
+        <header>
+          <h3>HEALTH</h3>
+          <small>Portable devices for medical prognosis and diagnosis based on biomarkers using non-invasive and rapid detection approaches.</small>
+        </header>
+        <div class="wwd-accent"></div>
+      </article>
+
+      <article class="wwd-card">
+        <div class="wwd-icon" aria-hidden="true">
+          <!-- honeycomb-like hexes -->
+          <svg viewBox="0 0 24 24"><path d="M7 4l3 2v4L7 12 4 10V6l3-2zm10 0l3 2v4l-3 2-3-2V6l3-2zM7 14l3 2v4l-3 2-3-2v-4l3-2zm10 0l3 2v4l-3 2-3-2v-4l3-2zM12 9l3 2v4l-3 2-3-2v-4l3-2z"/></svg>
+        </div>
+        <header>
+          <h3>TECHNOLOGY</h3>
+          <small>Laser Spectroscopy and Artificial Intelligence-based technology have been developed and patented. Two prototypes were demonstrated and successfully deployed.</small>
+        </header>
+        <div class="wwd-accent"></div>
+      </article>
+
+      <article class="wwd-card">
+        <div class="wwd-icon" aria-hidden="true">
+          <!-- detection / target -->
+          <svg viewBox="0 0 24 24"><path d="M11 2h2v3a7 7 0 0 1 6 6h3v2h-3a7 7 0 0 1-6 6v3h-2v-3a7 7 0 0 1-6-6H2v-2h3a7 7 0 0 1 6-6V2zm1 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>
+        </div>
+        <header>
+          <h3>DETECTION</h3>
+          <small>An instrument for the detection of bacteria, silk, and jewelry gems authentication &amp; quality control of raw materials and pharmaceuticals, etc.</small>
+        </header>
+        <div class="wwd-accent"></div>
+      </article>
+
+      <article class="wwd-card">
+        <div class="wwd-icon" aria-hidden="true">
+          <!-- shield -->
+          <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5.25-3.44 9.86-8 11-4.56-1.14-8-5.75-8-11V5l8-3z"/></svg>
+        </div>
+        <header>
+          <h3>SAFETY</h3>
+          <small>Technologies for the safety and security of individuals from the environment.</small>
+        </header>
+        <div class="wwd-accent"></div>
+      </article>
+
+      <article class="wwd-card">
+        <div class="wwd-icon" aria-hidden="true">
+          <!-- chat bubbles -->
+          <svg viewBox="0 0 24 24"><path d="M2 4h14v10H6l-4 4V4zm20 3v13l-4-4H9v-2h9V7h4z"/></svg>
+        </div>
+        <header>
+          <h3>CONSULTATION</h3>
+          <small>Consultancy on custom designed instruments (ex: portable versions, underwater detection, etc.).</small>
+        </header>
+        <div class="wwd-accent"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+  
+  <section class="section dyn-showcase">
+  <div class="swiper dyn-swiper">
+    <div class="swiper-wrapper" id="dyn-wrapper"></div>
+
+    <!-- controls -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  <!-- slide template -->
+  <template id="dyn-slide-template">
+    <div class="swiper-slide dyn-slide">
+      <div class="dyn-card">
+        <div class="dyn-top">
+          <h1 class="dyn-h1"></h1>
+          <h2 class="dyn-h2"></h2>
+          <p class="dyn-sub"></p>
+        </div>
+
+        <div class="dyn-media">
+          <img class="dyn-img" alt="" />
+        </div>
+
+        <div class="dyn-bottom">
+          <p class="dyn-cap"></p>
+        </div>
+      </div>
+    </div>
+  </template>
+</section>
+
+  
+  
+<section class="section metrics" id="metrics">
+  <h2>Our Impact</h2>
+
+  <div class="metrics-grid">
+    <!-- Years of Experience -->
+    <article class="metric" data-target="40" data-suffix="+">
+      <div class="metric-card">
+        <div class="metric-number" aria-label="40 plus">0</div>
+        <p>Years of Experience</p>
+      </div>
+    </article>
+
+    <!-- Publications -->
+    <article class="metric" data-target="200" data-suffix="+">
+      <div class="metric-card">
+        <div class="metric-number" aria-label="200 plus">0</div>
+        <p>Scientific Publications</p>
+      </div>
+    </article>
+
+    <!-- Patents -->
+    <article class="metric" data-target="12">
+      <div class="metric-card">
+        <div class="metric-number" aria-label="12">0</div>
+        <p>Patents</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <!-- LEFT: Info -->
+    <div class="contact-info">
+      <p>
+        <strong>Address:</strong><br>
+        Indian Institute of Science Campus, Bengaluru,<br>
+        Karnataka 560012
+      </p>
+      <p><strong>Email:</strong> <a href="mailto:info@gp.com">info@gp.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+910000000000">+91 00000 00000</a></p>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>&copy; 2025 Gyroid Photonics Pvt. Ltd. All Rights Reserved.</p>
+    <div class="socials">
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+  <!-- tsParticles library -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+  <!-- Initialize tsParticles -->
+  <script>
+    tsParticles.load("tsparticles", {
+      fpsLimit: 60,
+      background: {
+        color: "#000000"
+      },
+      particles: {
+        number: {
+          value: 50,
+          density: {
+            enable: true,
+            area: 800
+          }
+        },
+        color: {
+          value: "#33d6ff"
+        },
+        shape: {
+          type: "circle"
+        },
+        opacity: {
+          value: 0.7,
+          random: false
+        },
+        size: {
+          value: 5,
+          random: { enable: true, minimumValue: 1 }
+        },
+        move: {
+          enable: true,
+          speed: 2,
+          direction: "none",
+          random: false,
+          straight: false,
+          outModes: {
+            default: "bounce"
+          }
+        },
+        links: {
+          enable: true,
+          distance: 150,
+          color: "#33d6ff",
+          opacity: 0.4,
+          width: 1
+        }
+      },
+      detectRetina: true
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  // 1) Your slides data
+  const slides = [
+    {
+      h1: "GYROID PHOTONICS",
+      h2: "INNOVATIONS AND TECHNOLOGIES PVT. LTD.,",
+      sub: "(A deep-tech start-up incubated at the Indian Institute of Science)",
+      img: "./images/gp1.avif",
+      imgAlt: "Bench-top photonics prototype",
+      caption: "Bench-top photonics prototype for rapid optical sensing and validation.",
+      theme: "light",            // 'light' or 'dark' UI for arrows/dots
+      mode: "contain",           // 'contain' (show full image) or 'cover' (hero)
+      zoom: 1.04                 // Ken Burns amount when active
+    },
+    {
+      h1: "GYROID PHOTONICS",
+      h2: "INNOVATIONS AND TECHNOLOGIES PVT. LTD.,",
+      sub: "(A deep-tech start-up incubated at the Indian Institute of Science)",
+      img: "./images/gp2.avif",
+      imgAlt: "Gyroid to hexagon",
+      caption:
+        "The shape of the GYROID is Tetradecahedral. One hexagonal side is abstracted into a 2D form in our logo, symbolizing sincerity, perfection, and reliability.",
+      theme: "light",
+      mode: "contain",
+      zoom: 1.03
+    },
+   {
+  h1: "Diagnosis of sepsis before symptoms appear:",
+  h2: "hospital validation",
+  sub: "",
+  img: "./images/gp5.avif",
+  imgAlt: "Sepsis workflow",
+  caption: "Portable, non-invasive diagnostic devices.",
+  theme: "light",     // arrows/dots look better on white
+  mode: "contain",    // <-- show full image
+  zoom: 1.03          // gentle zoom without cropping
+},
+{
+  h1: "GYROID PHOTONICS",
+  h2: "INNOVATIONS AND TECHNOLOGIES PVT. LTD.,",
+  sub: "(A deep-tech start-up incubated at the Indian Institute of Science)",
+  img: "./images/honey.png",
+  imgAlt: "Honeycomb logo",
+  caption: "Logo Inspired by Honeycomb",   // this will be <strong>
+  h3: "Honeycomb represents perfect structure and it is also associated with intelligence.", 
+  theme: "light",
+  mode: "contain",
+  zoom: 1.01,
+  variant: "logo"
+}
+
+
+,
+
+  ];
+// 2) Render slides from template
+const wrapper = document.getElementById("dyn-wrapper");
+const tpl = document.getElementById("dyn-slide-template");
+
+slides.forEach(s => {
+  const node = tpl.content.cloneNode(true);
+
+  node.querySelector(".dyn-h1").textContent = s.h1 || "";
+  node.querySelector(".dyn-h2").textContent = s.h2 || "";
+  node.querySelector(".dyn-sub").textContent = s.sub || "";
+
+  const img = node.querySelector(".dyn-img");
+  img.src = s.img;
+  img.alt = s.imgAlt || "";
+  if (s.mode === "cover") img.classList.add("cover");
+  img.classList.add("kenburns");
+  img.style.setProperty("--zoom", s.zoom || 1.06);
+
+  // caption + optional h3
+  const cap = node.querySelector(".dyn-cap");
+  cap.replaceChildren(); // clear
+
+  if (s.caption) {
+    const strong = document.createElement("strong");
+    strong.textContent = s.caption;
+    cap.appendChild(strong);
+  }
+  if (s.h3) {
+    const sub = document.createElement("div");
+    sub.className = "dyn-cap-sub";
+    sub.textContent = s.h3;
+    cap.appendChild(sub);
+  }
+
+  // set UI theme
+  const slideEl = node.querySelector(".dyn-slide");
+  slideEl.dataset.theme = s.theme || "light";
+
+  wrapper.appendChild(node);
+});
+
+  // 3) Init Swiper
+  const swiper = new Swiper(".dyn-swiper", {
+    loop: true,
+    speed: 900,
+    effect: "fade",
+    fadeEffect: { crossFade: true },
+    autoplay: { delay: 3800, disableOnInteraction: false },
+    pagination: { el: ".swiper-pagination", clickable: true },
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+    autoHeight: true,
+    keyboard: { enabled: true },
+    on: {
+      init() { applyTheme(this); animateIn(this); },
+      slideChangeTransitionStart() { applyTheme(this); animateIn(this); }
+    }
+  });
+
+  // 4) Per-slide UI theme (arrows/dots color)
+  function applyTheme(sw) {
+    const active = sw.slides[sw.activeIndex];
+    const theme = active?.dataset?.theme || "light";
+    const container = document.querySelector(".dyn-showcase");
+    container.classList.toggle("light-ui", theme === "light");
+  }
+
+  // 5) Text + media entrance animation (GSAP)
+  function animateIn(sw) {
+    const active = sw.slides[sw.activeIndex];
+    const card = active.querySelector(".dyn-card");
+    if (!card) return;
+
+    gsap.killTweensOf(card.querySelectorAll(".dyn-top, .dyn-media, .dyn-bottom"));
+
+    gsap.fromTo(card.querySelector(".dyn-top"), {autoAlpha:0, y:-20}, {autoAlpha:1, y:0, duration:.5, ease:"power2.out"});
+    gsap.fromTo(card.querySelector(".dyn-media"), {autoAlpha:0, y:10}, {autoAlpha:1, y:0, duration:.6, delay:.1, ease:"power2.out"});
+    gsap.fromTo(card.querySelector(".dyn-bottom"), {autoAlpha:0, y:10}, {autoAlpha:1, y:0, duration:.6, delay:.2, ease:"power2.out"});
+  }
+</script>
+
+
+  <script src="js/script.js"></script>
+  <script>
+  const io2 = new IntersectionObserver((entries)=>{
+    entries.forEach((e,i)=>{
+      if (e.isIntersecting) {
+        // stagger a bit
+        setTimeout(()=> e.target.classList.add('in-view'), i * 90);
+        io2.unobserve(e.target);
+      }
+    });
+  }, {threshold:.15});
+
+  document.querySelectorAll('.wwd-card').forEach(c => io2.observe(c));
+</script>
+<script>
+  // Smooth counter using requestAnimationFrame + easing
+  function animateCount(el, to, {duration=1200, prefix="", suffix=""} = {}) {
+    const start = performance.now();
+    const from = 0;
+    const fmt = n => n.toLocaleString();
+
+    function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+
+    function frame(now){
+      const p = Math.min(1, (now - start) / duration);
+      const value = Math.round(from + (to - from) * easeOutCubic(p));
+      el.textContent = `${prefix}${fmt(value)}${suffix}`;
+      if (p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  // Fire when section enters viewport (once)
+  const metrics = document.querySelectorAll('#metrics .metric');
+  const once = new Set();
+
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting && !once.has(entry.target)) {
+        once.add(entry.target);
+        const nEl = entry.target.querySelector('.metric-number');
+        const to = parseInt(entry.target.dataset.target || "0", 10);
+        const prefix = entry.target.dataset.prefix || "";
+        const suffix = entry.target.dataset.suffix || "";
+        // optional per-item duration: data-duration="1500"
+        const duration = parseInt(entry.target.dataset.duration || "1200", 10);
+        animateCount(nEl, to, {duration, prefix, suffix});
+      }
+    });
+  }, {threshold: .35});
+
+  metrics.forEach(m => io.observe(m));
+
+  // OPTIONAL: recalc Swiper height if this sits inside a slide with autoHeight
+  if (window.swiper) {
+    io.observe(document.getElementById('metrics'));
+  }
+</script>
+<script>
+  // Make sure first word is NOT "Safety"
+  const words = ["Health", "Detection", "Innovation"]; 
+  const el = document.getElementById("hero-rotator");
+  if (el){
+    let i = 0;
+    setInterval(()=>{
+      i = (i+1) % words.length;
+      el.style.opacity = 0;
+      setTimeout(()=>{
+        el.textContent = words[i];
+        el.style.opacity = 1;
+      }, 180);
+    }, 2200);
+  }
+</script>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.getElementById('site-nav');
+  toggle?.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+</script>
+
+</body>
+</html>
